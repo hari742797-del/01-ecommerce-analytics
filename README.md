@@ -1,6 +1,6 @@
 # Olist E-Commerce Analytics
 
-An end-to-end e-commerce analytics project using **Python, Pandas, SQL and Power BI** to analyze delivery performance, customer satisfaction, seller performance, product categories, and logistics routes.
+An end-to-end e-commerce analytics project using **Python, Pandas and Power BI** to analyze delivery performance, customer satisfaction, seller performance, product categories, and logistics routes.
 
 ---
 
@@ -33,7 +33,6 @@ The analysis focuses on five major business questions:
 - **Python**
 - **Pandas**
 - **Jupyter Notebook**
-- **SQL**
 - **Power BI**
 - **DAX**
 - **Git & GitHub**
@@ -60,9 +59,6 @@ The analysis focuses on five major business questions:
 │
 ├── images/
 │   └── Dashboard screenshots
-│
-├── sql/
-│   └── SQL analysis
 │
 ├── .gitignore
 └── README.md
